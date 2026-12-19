@@ -24,8 +24,8 @@ Mozilla Public License 2.0.
 - [Website](https://dirhatch.org)
 - [Become a sponsor](https://github.com/sponsors/DirHatch)
 
-### Who we are
+### Who makes DirHatch
 
-DirHatch is made by Diverse Digital Solution Inc, a small software company
-in Calgary, Canada. Vitaliy Gnidenko ([@lart5](https://github.com/lart5))
-is the lead developer and leads the small team that builds DirHatch.
+DirHatch is built by one developer, Vitaliy Gnidenko
+([@lart5](https://github.com/lart5)), in Calgary, Canada, through his
+company, Diverse Digital Solution Inc.
