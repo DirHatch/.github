@@ -26,6 +26,6 @@ Mozilla Public License 2.0.
 
 ### Who makes DirHatch
 
-DirHatch is built by one developer, Vitaliy Gnidenko
+DirHatch is built by one developer, Vitalii Hnidenko
 ([@lart5](https://github.com/lart5)), in Calgary, Canada, through his
 company, Diverse Digital Solution Inc.
